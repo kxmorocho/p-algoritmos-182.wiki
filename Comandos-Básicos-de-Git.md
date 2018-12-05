@@ -33,3 +33,7 @@ git push
 git pull
 ***
 
+# Ejemplo de Uso de comando de Git
+
+![git](https://github.com/kxmorocho/p-algoritmos-182/blob/master/ejemplo2.png)
+
