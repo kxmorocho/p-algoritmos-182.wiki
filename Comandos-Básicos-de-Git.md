@@ -1,6 +1,6 @@
 # Comandos
 
-Para tener un repositorio de git de manera local en nuestra pc realizamos lo siguiente:
+# Para tener un repositorio de git de manera local en nuestra pc realizamos lo siguiente:
 
 * Se obtiene el url del repositorio
 * Se ubica en la carpeta que se va a clonar y se utiliza el comando:
